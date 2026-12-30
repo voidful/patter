@@ -1,6 +1,8 @@
 # patter
 speech-to-text framework in PyTorch with initial support for the DeepSpeech2 architecture (and variants of it). 
 
+Use a [sample configuration](sample_configs) and a short recording with a known transcript. Inspect the input sample rate and valid sequence length before comparing the decoded text with the transcript. [Notebooks](notebooks) · [Model code](patter) · [Package setup](setup.py)
+
 ## Features
 - File-based configuration of corpora definitions, model architecture, and training configuration for repeatability
 - DeepSpeech model is highly configurable
